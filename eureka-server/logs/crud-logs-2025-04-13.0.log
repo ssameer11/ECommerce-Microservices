@@ -1,0 +1,179 @@
+2025-04-13 01:40:55 [Test worker] INFO  ControllerIntegrationTest - Starting ControllerIntegrationTest using Java 11.0.21 on DESKTOP-V13JQN0 with PID 7508 (started by Sameer Shaikh in C:\Code\CRUDApi)
+2025-04-13 01:40:55 [Test worker] INFO  ControllerIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-04-13 01:40:56 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-13 01:40:56 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 63 ms. Found 1 JPA repository interfaces.
+2025-04-13 01:40:57 [Test worker] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-13 01:40:58 [Test worker] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.12.Final
+2025-04-13 01:40:58 [Test worker] INFO  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-04-13 01:40:58 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-04-13 01:40:58 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-04-13 01:40:58 [Test worker] INFO  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-04-13 01:40:59 [Test worker] DEBUG org.hibernate.SQL - create table book (id bigint not null, author varchar(255), copies_sold integer, title varchar(255), primary key (id))
+2025-04-13 01:40:59 [Test worker] DEBUG org.hibernate.SQL - create sequence hibernate_sequence start with 1 increment by 1
+2025-04-13 01:40:59 [Test worker] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-04-13 01:40:59 [Test worker] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:41:01 [Test worker] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb1'
+2025-04-13 01:41:03 [Test worker] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-04-13 01:41:03 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-04-13 01:41:03 [Test worker] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 13 endpoint(s) beneath base path '/actuator'
+2025-04-13 01:41:03 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 62 ms
+2025-04-13 01:41:03 [Test worker] INFO  ControllerIntegrationTest - Started ControllerIntegrationTest in 8.564 seconds (JVM running for 10.268)
+2025-04-13 01:41:03 [Test worker] TRACE o.e.c.BookManagementController - Entered the controller for creating new Book
+2025-04-13 01:41:03 [Test worker] DEBUG o.e.c.BookManagementController - Author name is Sameer for book Title: Sameer Test Id: null Author: Sameer copiesSold: 20
+2025-04-13 01:41:03 [Test worker] INFO  o.e.c.BookManagementController - This is the computed result 402
+2025-04-13 01:41:03 [Test worker] WARN  o.e.c.BookManagementController - The computation was not accurate but it was still in range with the value as 402
+2025-04-13 01:41:03 [Test worker] ERROR o.e.c.BookManagementController - The computed value exceeds the range with the value of 402
+2025-04-13 01:41:03 [Test worker] DEBUG org.hibernate.SQL - call next value for hibernate_sequence
+2025-04-13 01:41:03 [Test worker] DEBUG org.hibernate.SQL - insert into book (author, copies_sold, title, id) values (?, ?, ?, ?)
+2025-04-13 01:41:03 [Test worker] TRACE o.e.c.BookManagementController - Exiting the controller for creating new Book
+2025-04-13 01:41:04 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:41:04 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-04-13 01:41:04 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-04-13 01:41:28 [Test worker] INFO  ControllerIntegrationTest - Starting ControllerIntegrationTest using Java 11.0.21 on DESKTOP-V13JQN0 with PID 11864 (started by Sameer Shaikh in C:\Code\CRUDApi)
+2025-04-13 01:41:28 [Test worker] INFO  ControllerIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-04-13 01:41:30 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-13 01:41:30 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 62 ms. Found 1 JPA repository interfaces.
+2025-04-13 01:41:31 [Test worker] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-13 01:41:31 [Test worker] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.12.Final
+2025-04-13 01:41:31 [Test worker] INFO  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-04-13 01:41:31 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-04-13 01:41:31 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-04-13 01:41:32 [Test worker] INFO  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-04-13 01:41:32 [Test worker] DEBUG org.hibernate.SQL - create table book (id bigint not null, author varchar(255), copies_sold integer, title varchar(255), primary key (id))
+2025-04-13 01:41:32 [Test worker] DEBUG org.hibernate.SQL - create sequence hibernate_sequence start with 1 increment by 1
+2025-04-13 01:41:32 [Test worker] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-04-13 01:41:32 [Test worker] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:41:34 [Test worker] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb1'
+2025-04-13 01:41:36 [Test worker] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-04-13 01:41:36 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-04-13 01:41:36 [Test worker] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 13 endpoint(s) beneath base path '/actuator'
+2025-04-13 01:41:36 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 75 ms
+2025-04-13 01:41:36 [Test worker] INFO  ControllerIntegrationTest - Started ControllerIntegrationTest in 8.733 seconds (JVM running for 10.493)
+2025-04-13 01:41:36 [Test worker] TRACE o.e.c.BookManagementController - Entered the controller for creating new Book
+2025-04-13 01:41:36 [Test worker] DEBUG o.e.c.BookManagementController - Author name is Sameer for book Title: Sameer Test Id: null Author: Sameer copiesSold: 20
+2025-04-13 01:41:36 [Test worker] INFO  o.e.c.BookManagementController - This is the computed result 402
+2025-04-13 01:41:36 [Test worker] WARN  o.e.c.BookManagementController - The computation was not accurate but it was still in range with the value as 402
+2025-04-13 01:41:36 [Test worker] ERROR o.e.c.BookManagementController - The computed value exceeds the range with the value of 402
+2025-04-13 01:41:36 [Test worker] DEBUG org.hibernate.SQL - call next value for hibernate_sequence
+2025-04-13 01:41:37 [Test worker] DEBUG org.hibernate.SQL - insert into book (author, copies_sold, title, id) values (?, ?, ?, ?)
+2025-04-13 01:41:37 [Test worker] TRACE o.e.c.BookManagementController - Exiting the controller for creating new Book
+2025-04-13 01:41:37 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:41:37 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-04-13 01:41:37 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-04-13 01:44:54 [Test worker] INFO  ControllerIntegrationTest - Starting ControllerIntegrationTest using Java 11.0.21 on DESKTOP-V13JQN0 with PID 13592 (started by Sameer Shaikh in C:\Code\CRUDApi)
+2025-04-13 01:44:54 [Test worker] INFO  ControllerIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-04-13 01:44:56 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-13 01:44:56 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 56 ms. Found 1 JPA repository interfaces.
+2025-04-13 01:44:57 [Test worker] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-13 01:44:57 [Test worker] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.12.Final
+2025-04-13 01:44:57 [Test worker] INFO  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-04-13 01:44:57 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-04-13 01:44:57 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-04-13 01:44:57 [Test worker] INFO  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-04-13 01:44:58 [Test worker] DEBUG org.hibernate.SQL - create table book (id bigint not null, author varchar(255), copies_sold integer, title varchar(255), primary key (id))
+2025-04-13 01:44:58 [Test worker] DEBUG org.hibernate.SQL - create sequence hibernate_sequence start with 1 increment by 1
+2025-04-13 01:44:58 [Test worker] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-04-13 01:44:58 [Test worker] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:45:00 [Test worker] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb1'
+2025-04-13 01:45:02 [Test worker] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-04-13 01:45:02 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-04-13 01:45:02 [Test worker] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 13 endpoint(s) beneath base path '/actuator'
+2025-04-13 01:45:02 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 62 ms
+2025-04-13 01:45:02 [Test worker] INFO  ControllerIntegrationTest - Started ControllerIntegrationTest in 8.249 seconds (JVM running for 9.945)
+2025-04-13 01:45:02 [Test worker] TRACE o.e.c.BookManagementController - Entered the controller for creating new Book
+2025-04-13 01:45:02 [Test worker] DEBUG o.e.c.BookManagementController - Author name is Sameer for book Title: Sameer Test Id: null Author: Sameer copiesSold: 20
+2025-04-13 01:45:02 [Test worker] INFO  o.e.c.BookManagementController - This is the computed result 402
+2025-04-13 01:45:02 [Test worker] WARN  o.e.c.BookManagementController - The computation was not accurate but it was still in range with the value as 402
+2025-04-13 01:45:02 [Test worker] ERROR o.e.c.BookManagementController - The computed value exceeds the range with the value of 402
+2025-04-13 01:45:02 [Test worker] DEBUG org.hibernate.SQL - call next value for hibernate_sequence
+2025-04-13 01:45:02 [Test worker] DEBUG org.hibernate.SQL - insert into book (author, copies_sold, title, id) values (?, ?, ?, ?)
+2025-04-13 01:45:02 [Test worker] TRACE o.e.c.BookManagementController - Exiting the controller for creating new Book
+2025-04-13 01:45:02 [Test worker] DEBUG org.hibernate.SQL - select book0_.id as id1_0_0_, book0_.author as author2_0_0_, book0_.copies_sold as copies_s3_0_0_, book0_.title as title4_0_0_ from book book0_ where book0_.id=?
+2025-04-13 01:45:02 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:45:03 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-04-13 01:45:03 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-04-13 01:47:39 [Test worker] INFO  ControllerIntegrationTest - Starting ControllerIntegrationTest using Java 11.0.21 on DESKTOP-V13JQN0 with PID 12620 (started by Sameer Shaikh in C:\Code\CRUDApi)
+2025-04-13 01:47:39 [Test worker] INFO  ControllerIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-04-13 01:47:41 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-13 01:47:41 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 55 ms. Found 1 JPA repository interfaces.
+2025-04-13 01:47:42 [Test worker] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-13 01:47:42 [Test worker] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.12.Final
+2025-04-13 01:47:42 [Test worker] INFO  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-04-13 01:47:42 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-04-13 01:47:42 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-04-13 01:47:42 [Test worker] INFO  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-04-13 01:47:43 [Test worker] DEBUG org.hibernate.SQL - create table book (id bigint not null, author varchar(255), copies_sold integer, title varchar(255), primary key (id))
+2025-04-13 01:47:43 [Test worker] DEBUG org.hibernate.SQL - create sequence hibernate_sequence start with 1 increment by 1
+2025-04-13 01:47:43 [Test worker] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-04-13 01:47:43 [Test worker] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:47:45 [Test worker] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb1'
+2025-04-13 01:47:46 [Test worker] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-04-13 01:47:46 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-04-13 01:47:46 [Test worker] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 13 endpoint(s) beneath base path '/actuator'
+2025-04-13 01:47:46 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 63 ms
+2025-04-13 01:47:46 [Test worker] INFO  ControllerIntegrationTest - Started ControllerIntegrationTest in 8.07 seconds (JVM running for 9.674)
+2025-04-13 01:47:47 [Test worker] TRACE o.e.c.BookManagementController - Entered the controller for creating new Book
+2025-04-13 01:47:47 [Test worker] DEBUG o.e.c.BookManagementController - Author name is Sameer for book Title: Sameer Test Id: null Author: Sameer copiesSold: 20
+2025-04-13 01:47:47 [Test worker] INFO  o.e.c.BookManagementController - This is the computed result 402
+2025-04-13 01:47:47 [Test worker] WARN  o.e.c.BookManagementController - The computation was not accurate but it was still in range with the value as 402
+2025-04-13 01:47:47 [Test worker] ERROR o.e.c.BookManagementController - The computed value exceeds the range with the value of 402
+2025-04-13 01:47:47 [Test worker] DEBUG org.hibernate.SQL - call next value for hibernate_sequence
+2025-04-13 01:47:47 [Test worker] DEBUG org.hibernate.SQL - insert into book (author, copies_sold, title, id) values (?, ?, ?, ?)
+2025-04-13 01:47:47 [Test worker] TRACE o.e.c.BookManagementController - Exiting the controller for creating new Book
+2025-04-13 01:47:47 [Test worker] DEBUG org.hibernate.SQL - select book0_.id as id1_0_0_, book0_.author as author2_0_0_, book0_.copies_sold as copies_s3_0_0_, book0_.title as title4_0_0_ from book book0_ where book0_.id=?
+2025-04-13 01:47:47 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:47:47 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-04-13 01:47:47 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-04-13 01:52:55 [Test worker] INFO  RepoIntegrationTest - Starting RepoIntegrationTest using Java 11.0.21 on DESKTOP-V13JQN0 with PID 10172 (started by Sameer Shaikh in C:\Code\CRUDApi)
+2025-04-13 01:52:55 [Test worker] INFO  RepoIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-04-13 01:52:56 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-13 01:52:56 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interfaces.
+2025-04-13 01:52:56 [Test worker] INFO  o.s.b.t.a.j.TestDatabaseAutoConfiguration$EmbeddedDataSourceBeanFactoryPostProcessor - Replacing 'dataSource' DataSource bean with embedded version
+2025-04-13 01:52:56 [Test worker] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:635f8966-1417-4af6-b50a-3078719f914b;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2025-04-13 01:52:56 [Test worker] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-13 01:52:57 [Test worker] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.12.Final
+2025-04-13 01:52:57 [Test worker] INFO  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-04-13 01:52:57 [Test worker] INFO  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-04-13 01:52:58 [Test worker] DEBUG org.hibernate.SQL - create table book (id bigint not null, author varchar(255), copies_sold integer, title varchar(255), primary key (id))
+2025-04-13 01:52:58 [Test worker] DEBUG org.hibernate.SQL - create sequence hibernate_sequence start with 1 increment by 1
+2025-04-13 01:52:58 [Test worker] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-04-13 01:52:58 [Test worker] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:52:58 [Test worker] INFO  RepoIntegrationTest - Started RepoIntegrationTest in 3.854 seconds (JVM running for 5.446)
+2025-04-13 01:52:58 [Test worker] INFO  o.s.t.c.t.TransactionContext - Began transaction (1) for test context [DefaultTestContext@363f6148 testClass = RepoIntegrationTest, testInstance = RepoIntegrationTest@758f4f03, testMethod = checkForRepo@RepoIntegrationTest, testException = [null], mergedContextConfiguration = [MergedContextConfiguration@4b21844c testClass = RepoIntegrationTest, locations = '{}', classes = '{class org.example.EurekaServerApplication}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTestContextBootstrapper=true}', contextCustomizers = set[org.springframework.boot.test.autoconfigure.OverrideAutoConfigurationContextCustomizerFactory$DisableAutoConfigurationContextCustomizer@50eca7c6, org.springframework.boot.test.autoconfigure.actuate.metrics.MetricsExportContextCustomizerFactory$DisableMetricExportContextCustomizer@6ca0256d, org.springframework.boot.test.autoconfigure.filter.TypeExcludeFiltersContextCustomizer@351584c0, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@bba68bc4, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizerFactory$Customizer@162be91c, [ImportsContextCustomizer@1b28f282 key = [org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration, org.springframework.boot.autoconfigure.data.jpa.JpaRepositoriesAutoConfiguration, org.springframework.boot.autoconfigure.flyway.FlywayAutoConfiguration, org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration, org.springframework.boot.autoconfigure.jdbc.DataSourceTransactionManagerAutoConfiguration, org.springframework.boot.autoconfigure.jdbc.JdbcTemplateAutoConfiguration, org.springframework.boot.autoconfigure.liquibase.LiquibaseAutoConfiguration, org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration, org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration, org.springframework.boot.autoconfigure.transaction.TransactionAutoConfiguration, org.springframework.boot.test.autoconfigure.jdbc.TestDatabaseAutoConfiguration, org.springframework.boot.test.autoconfigure.orm.jpa.TestEntityManagerAutoConfiguration]], org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@72bd06ca, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@4fe89c24, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestArgs@1, org.springframework.boot.test.context.SpringBootTestWebEnvironment@0], contextLoader = 'org.springframework.boot.test.context.SpringBootContextLoader', parent = [null]], attributes = map['org.springframework.test.context.event.ApplicationEventsTestExecutionListener.recordApplicationEvents' -> false]]; transaction manager [org.springframework.orm.jpa.JpaTransactionManager@25c6ab3f]; rollback [true]
+2025-04-13 01:52:58 [Test worker] DEBUG org.hibernate.SQL - call next value for hibernate_sequence
+2025-04-13 01:52:59 [Test worker] INFO  o.s.t.c.t.TransactionContext - Rolled back transaction for test: [DefaultTestContext@363f6148 testClass = RepoIntegrationTest, testInstance = RepoIntegrationTest@758f4f03, testMethod = checkForRepo@RepoIntegrationTest, testException = [null], mergedContextConfiguration = [MergedContextConfiguration@4b21844c testClass = RepoIntegrationTest, locations = '{}', classes = '{class org.example.EurekaServerApplication}', contextInitializerClasses = '[]', activeProfiles = '{}', propertySourceLocations = '{}', propertySourceProperties = '{org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTestContextBootstrapper=true}', contextCustomizers = set[org.springframework.boot.test.autoconfigure.OverrideAutoConfigurationContextCustomizerFactory$DisableAutoConfigurationContextCustomizer@50eca7c6, org.springframework.boot.test.autoconfigure.actuate.metrics.MetricsExportContextCustomizerFactory$DisableMetricExportContextCustomizer@6ca0256d, org.springframework.boot.test.autoconfigure.filter.TypeExcludeFiltersContextCustomizer@351584c0, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@bba68bc4, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizerFactory$Customizer@162be91c, [ImportsContextCustomizer@1b28f282 key = [org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration, org.springframework.boot.autoconfigure.data.jpa.JpaRepositoriesAutoConfiguration, org.springframework.boot.autoconfigure.flyway.FlywayAutoConfiguration, org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration, org.springframework.boot.autoconfigure.jdbc.DataSourceTransactionManagerAutoConfiguration, org.springframework.boot.autoconfigure.jdbc.JdbcTemplateAutoConfiguration, org.springframework.boot.autoconfigure.liquibase.LiquibaseAutoConfiguration, org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration, org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration, org.springframework.boot.autoconfigure.transaction.TransactionAutoConfiguration, org.springframework.boot.test.autoconfigure.jdbc.TestDatabaseAutoConfiguration, org.springframework.boot.test.autoconfigure.orm.jpa.TestEntityManagerAutoConfiguration]], org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@72bd06ca, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@4fe89c24, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestArgs@1, org.springframework.boot.test.context.SpringBootTestWebEnvironment@0], contextLoader = 'org.springframework.boot.test.context.SpringBootContextLoader', parent = [null]], attributes = map['org.springframework.test.context.event.ApplicationEventsTestExecutionListener.recordApplicationEvents' -> false]]
+2025-04-13 01:52:59 [Test worker] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Neither @ContextConfiguration nor @ContextHierarchy found for test class [ControllerIntegrationTest], using SpringBootContextLoader
+2025-04-13 01:52:59 [Test worker] INFO  o.s.t.c.s.AbstractContextLoader - Could not detect default resource locations for test class [ControllerIntegrationTest]: no resource found for suffixes {-context.xml, Context.groovy}.
+2025-04-13 01:52:59 [Test worker] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Loaded default TestExecutionListener class names from location [META-INF/spring.factories]: [org.springframework.boot.test.autoconfigure.restdocs.RestDocsTestExecutionListener, org.springframework.boot.test.autoconfigure.web.client.MockRestServiceServerResetTestExecutionListener, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcPrintOnlyOnFailureTestExecutionListener, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverTestExecutionListener, org.springframework.boot.test.autoconfigure.webservices.client.MockWebServiceServerTestExecutionListener, org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener, org.springframework.boot.test.mock.mockito.ResetMocksTestExecutionListener, org.springframework.test.context.web.ServletTestExecutionListener, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener, org.springframework.test.context.event.ApplicationEventsTestExecutionListener, org.springframework.test.context.support.DependencyInjectionTestExecutionListener, org.springframework.test.context.support.DirtiesContextTestExecutionListener, org.springframework.test.context.transaction.TransactionalTestExecutionListener, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener, org.springframework.test.context.event.EventPublishingTestExecutionListener]
+2025-04-13 01:52:59 [Test worker] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Using TestExecutionListeners: [org.springframework.test.context.web.ServletTestExecutionListener@647aa45c, org.springframework.test.context.support.DirtiesContextBeforeModesTestExecutionListener@3922b297, org.springframework.test.context.event.ApplicationEventsTestExecutionListener@2d02a066, org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener@72c1bf75, org.springframework.boot.test.autoconfigure.SpringBootDependencyInjectionTestExecutionListener@43a8bd35, org.springframework.test.context.support.DirtiesContextTestExecutionListener@6fb219dd, org.springframework.test.context.transaction.TransactionalTestExecutionListener@570b85dd, org.springframework.test.context.jdbc.SqlScriptsTestExecutionListener@28ceb25e, org.springframework.test.context.event.EventPublishingTestExecutionListener@2e09e367, org.springframework.boot.test.autoconfigure.restdocs.RestDocsTestExecutionListener@518a7b8a, org.springframework.boot.test.autoconfigure.web.client.MockRestServiceServerResetTestExecutionListener@5a24390b, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcPrintOnlyOnFailureTestExecutionListener@7253c53, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverTestExecutionListener@66d6e50b, org.springframework.boot.test.autoconfigure.webservices.client.MockWebServiceServerTestExecutionListener@64829470, org.springframework.boot.test.mock.mockito.ResetMocksTestExecutionListener@1f95158a]
+2025-04-13 01:52:59 [Test worker] INFO  ControllerIntegrationTest - Starting ControllerIntegrationTest using Java 11.0.21 on DESKTOP-V13JQN0 with PID 10172 (started by Sameer Shaikh in C:\Code\CRUDApi)
+2025-04-13 01:52:59 [Test worker] INFO  ControllerIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+2025-04-13 01:53:00 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-13 01:53:00 [Test worker] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interfaces.
+2025-04-13 01:53:00 [Test worker] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-13 01:53:00 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-04-13 01:53:00 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-04-13 01:53:00 [Test worker] INFO  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-04-13 01:53:00 [Test worker] DEBUG org.hibernate.SQL - create table book (id bigint not null, author varchar(255), copies_sold integer, title varchar(255), primary key (id))
+2025-04-13 01:53:00 [Test worker] DEBUG org.hibernate.SQL - create sequence hibernate_sequence start with 1 increment by 1
+2025-04-13 01:53:00 [Test worker] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-04-13 01:53:00 [Test worker] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:53:02 [Test worker] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb1'
+2025-04-13 01:53:03 [Test worker] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-04-13 01:53:03 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-04-13 01:53:03 [Test worker] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 13 endpoint(s) beneath base path '/actuator'
+2025-04-13 01:53:03 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 47 ms
+2025-04-13 01:53:03 [Test worker] INFO  ControllerIntegrationTest - Started ControllerIntegrationTest in 4.356 seconds (JVM running for 10.197)
+2025-04-13 01:53:03 [Test worker] TRACE o.e.c.BookManagementController - Entered the controller for creating new Book
+2025-04-13 01:53:03 [Test worker] DEBUG o.e.c.BookManagementController - Author name is Sameer for book Title: Sameer Test Id: null Author: Sameer copiesSold: 20
+2025-04-13 01:53:03 [Test worker] INFO  o.e.c.BookManagementController - This is the computed result 402
+2025-04-13 01:53:03 [Test worker] WARN  o.e.c.BookManagementController - The computation was not accurate but it was still in range with the value as 402
+2025-04-13 01:53:03 [Test worker] ERROR o.e.c.BookManagementController - The computed value exceeds the range with the value of 402
+2025-04-13 01:53:03 [Test worker] DEBUG org.hibernate.SQL - call next value for hibernate_sequence
+2025-04-13 01:53:03 [Test worker] DEBUG org.hibernate.SQL - insert into book (author, copies_sold, title, id) values (?, ?, ?, ?)
+2025-04-13 01:53:03 [Test worker] TRACE o.e.c.BookManagementController - Exiting the controller for creating new Book
+2025-04-13 01:53:04 [Test worker] DEBUG org.hibernate.SQL - select book0_.id as id1_0_0_, book0_.author as author2_0_0_, book0_.copies_sold as copies_s3_0_0_, book0_.title as title4_0_0_ from book book0_ where book0_.id=?
+2025-04-13 01:53:04 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:53:04 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-13 01:53:04 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-04-13 01:53:04 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
